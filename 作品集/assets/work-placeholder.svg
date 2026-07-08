@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Artwork placeholder">
+  <rect width="600" height="600" fill="#fff"/>
+  <rect x="12" y="12" width="576" height="576" fill="#f7f5ef" stroke="#111" stroke-width="24"/>
+  <path d="M72 426 196 276l92 88 78-118 162 180" fill="none" stroke="#111" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="426" cy="158" r="54" fill="#f0d84f" stroke="#111" stroke-width="18"/>
+  <path d="M88 104h164M88 154h104M88 500h424" stroke="#111" stroke-width="14" stroke-linecap="round"/>
+  <text x="300" y="552" fill="#111" font-family="Arial, sans-serif" font-size="34" font-weight="900" text-anchor="middle">WORK IMAGE</text>
+</svg>

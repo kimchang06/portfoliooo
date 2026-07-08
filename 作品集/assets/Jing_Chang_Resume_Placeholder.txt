@@ -1,0 +1,14 @@
+Jing Chang Resume Placeholder
+
+Replace this file with your final resume PDF and update the link in index.html:
+
+assets/Jing_Chang_Resume.pdf
+
+Suggested resume sections:
+- Education
+- Design Experience
+- Research / Internship Experience
+- Selected Projects
+- Skills
+- Awards / Exhibitions
+- Contact
