@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Jing Chang is a UI/UX design student exploring visual arts, interaction, 3D, digital studio work, and interdisciplinary design."
+    />
+    <title>Jing Chang | UI/UX Design Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&family=Rock+3D&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=87" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Jing Chang home">JC</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="site-nav">
+        <a href="#profile">Profile</a>
+        <a href="#high-school">High School Projects</a>
+        <a href="#college">College Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero archive-home section">
+        <div class="home-stars-layer" aria-hidden="true"></div>
+        <div class="home-trail-layer" aria-hidden="true"></div>
+        <div class="archive-title" aria-label="Jing Chang">
+          <span class="text-type" data-text-type="JING CHANG" data-typing-speed="150" data-initial-delay="320">
+            <span class="text-type__content"></span>
+          </span>
+        </div>
+
+        <div class="archive-intro">
+          <p aria-hidden="true"></p>
+          <div class="archive-actions" aria-label="Homepage quick actions">
+            <a href="#profile" data-home-entry>Quick overview</a>
+            <a href="assets/jing_resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+          </div>
+        </div>
+
+        <nav class="folder-grid" aria-label="Portfolio sections">
+          <a class="folder-link" href="#profile" data-folder-link>
+            <span class="home-cat-icon" role="img" aria-label="Profile">
+              <img class="home-cat home-cat-normal" src="assets/home-cats/cat-strip-normal-1.png" alt="" />
+              <img class="home-cat home-cat-hover" src="assets/home-cats/cat-strip-hover-1.png" alt="" />
+            </span>
+            <span class="folder-label">Profile</span>
+          </a>
+
+          <a class="folder-link" href="#high-school" data-folder-link>
+            <span class="home-cat-icon" role="img" aria-label="High school projects">
+              <img class="home-cat home-cat-normal" src="assets/home-cats/cat-strip-normal-2.png" alt="" />
+              <img class="home-cat home-cat-hover" src="assets/home-cats/cat-strip-hover-2.png" alt="" />
+            </span>
+            <span class="folder-label">High School Projects</span>
+          </a>
+
+          <a class="folder-link" href="#college" data-folder-link>
+            <span class="home-cat-icon" role="img" aria-label="College projects">
+              <img class="home-cat home-cat-normal" src="assets/home-cats/cat-strip-normal-3.png" alt="" />
+              <img class="home-cat home-cat-hover" src="assets/home-cats/cat-strip-hover-3.png" alt="" />
+            </span>
+            <span class="folder-label">College Projects</span>
+          </a>
+
+          <a class="folder-link" href="#contact" data-folder-link>
+            <span class="home-cat-icon" role="img" aria-label="Contact">
+              <img class="home-cat home-cat-normal" src="assets/home-cats/cat-strip-normal-4.png" alt="" />
+              <img class="home-cat home-cat-hover" src="assets/home-cats/cat-strip-hover-4.png" alt="" />
+            </span>
+            <span class="folder-label">Contact</span>
+          </a>
+        </nav>
+      </section>
+
+      <section id="profile" class="profile section clean-page">
+        <div class="page-tabs pill-nav-container" aria-label="Section navigation">
+          <nav class="pill-nav" aria-label="Primary">
+            <a class="pill-logo" href="#home" aria-label="Back to homepage"><img src="assets/profile-cats/nav-cat.png" alt="" /></a>
+            <div class="pill-nav-items desktop-only">
+              <ul class="pill-list" role="menubar">
+                <li role="none"><a class="pill page-tab active" role="menuitem" href="#profile"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">profile</span><span class="pill-label-hover" aria-hidden="true">profile</span></span></a></li>
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#high-school"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">highschool projects</span><span class="pill-label-hover" aria-hidden="true">highschool projects</span></span></a></li>
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#college"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">college projects</span><span class="pill-label-hover" aria-hidden="true">college projects</span></span></a></li>
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#contact"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">contact</span><span class="pill-label-hover" aria-hidden="true">contact</span></span></a></li>
+              </ul>
+            </div>
+            <button class="mobile-menu-button mobile-only" type="button" aria-label="Toggle menu" aria-expanded="false" data-pill-menu-button><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+          </nav>
+          <div class="mobile-menu-popover mobile-only" data-pill-mobile-menu>
+            <ul class="mobile-menu-list">
+              <li><a class="mobile-menu-link active" href="#profile">profile</a></li>
+              <li><a class="mobile-menu-link" href="#high-school">highschool projects</a></li>
+              <li><a class="mobile-menu-link" href="#college">college projects</a></li>
+              <li><a class="mobile-menu-link" href="#contact">contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="profile-minimal">
+          <div class="profile-photo-stack">
+            <img class="profile-composite-photo" src="assets/profile-cats/profile-composite.png" alt="Portrait of Jing Chang with a hand-drawn cat" />
+          </div>
+          <div class="profile-minimal-copy">
+            <div class="profile-hello" aria-label="Hello">
+              <span class="text-type" data-text-type="HELLO" data-typing-speed="190" data-initial-delay="260">
+                <span class="text-type__content"></span>
+              </span>
+            </div>
+            <p>
+              I'm Jing, an undergraduate student at Washington University in St. Louis, majoring in Computer Science
+              and Communication Design with a minor in Human-Computer Interaction (HCI). I’m passionate about designing
+              intuitive, user-centered digital experiences that combine aesthetics with functionality. My work explores
+              the intersection of design and technology, where creativity meets problem-solving. I enjoy transforming
+              ideas into engaging interfaces and am always eager to learn, experiment, and create meaningful products.
+            </p>
+            <p class="profile-outro">
+              Always open to new opportunities and collaborations. Feel free to reach out!
+            </p>
+            <a class="profile-mail-button" href="mailto:chang.jing@wustl.edu" aria-label="Email Jing Chang">
+              <span class="mail-art" aria-hidden="true">
+                <img class="mail-art-image mail-art-closed" src="assets/mail-closed.png" alt="" />
+                <img class="mail-art-image mail-art-open" src="assets/mail-open.png" alt="" />
+              </span>
+              <span class="mail-address">chang.jing@wustl.edu</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="high-school" class="projects section clean-page highschool-page">
+        <div class="page-tabs pill-nav-container" aria-label="Section navigation">
+          <nav class="pill-nav" aria-label="Primary">
+            <a class="pill-logo" href="#home" aria-label="Back to homepage"><img src="assets/profile-cats/nav-cat.png" alt="" /></a>
+            <div class="pill-nav-items desktop-only">
+              <ul class="pill-list" role="menubar">
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#profile"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">profile</span><span class="pill-label-hover" aria-hidden="true">profile</span></span></a></li>
+                <li role="none"><a class="pill page-tab active" role="menuitem" href="#high-school"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">highschool projects</span><span class="pill-label-hover" aria-hidden="true">highschool projects</span></span></a></li>
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#college"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">college projects</span><span class="pill-label-hover" aria-hidden="true">college projects</span></span></a></li>
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#contact"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">contact</span><span class="pill-label-hover" aria-hidden="true">contact</span></span></a></li>
+              </ul>
+            </div>
+            <button class="mobile-menu-button mobile-only" type="button" aria-label="Toggle menu" aria-expanded="false" data-pill-menu-button><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+          </nav>
+          <div class="mobile-menu-popover mobile-only" data-pill-mobile-menu>
+            <ul class="mobile-menu-list">
+              <li><a class="mobile-menu-link" href="#profile">profile</a></li>
+              <li><a class="mobile-menu-link active" href="#high-school">highschool projects</a></li>
+              <li><a class="mobile-menu-link" href="#college">college projects</a></li>
+              <li><a class="mobile-menu-link" href="#contact">contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="highschool-shell">
+          <aside class="hs-folder-list" aria-label="High school project folders">
+            <button class="hs-folder active" type="button" data-hs-category="artworks">
+              <span class="folder hs-folder-icon" aria-hidden="true">
+                <span class="folder__back">
+                  <span class="paper paper-1"></span>
+                  <span class="paper paper-2"></span>
+                  <span class="paper paper-3"></span>
+                  <span class="folder__front"></span>
+                  <span class="folder__front right"></span>
+                </span>
+              </span>
+              <span class="hs-folder-label">school artworks</span>
+            </button>
+            <button class="hs-folder" type="button" data-hs-category="posters">
+              <span class="folder hs-folder-icon" aria-hidden="true">
+                <span class="folder__back">
+                  <span class="paper paper-1"></span>
+                  <span class="paper paper-2"></span>
+                  <span class="paper paper-3"></span>
+                  <span class="folder__front"></span>
+                  <span class="folder__front right"></span>
+                </span>
+              </span>
+              <span class="hs-folder-label">graphic posters</span>
+            </button>
+            <button class="hs-folder" type="button" data-hs-category="ui">
+              <span class="folder hs-folder-icon" aria-hidden="true">
+                <span class="folder__back">
+                  <span class="paper paper-1"></span>
+                  <span class="paper paper-2"></span>
+                  <span class="paper paper-3"></span>
+                  <span class="folder__front"></span>
+                  <span class="folder__front right"></span>
+                </span>
+              </span>
+              <span class="hs-folder-label">UI program</span>
+            </button>
+            <button class="hs-folder" type="button" data-hs-category="installation">
+              <span class="folder hs-folder-icon" aria-hidden="true">
+                <span class="folder__back">
+                  <span class="paper paper-1"></span>
+                  <span class="paper paper-2"></span>
+                  <span class="paper paper-3"></span>
+                  <span class="folder__front"></span>
+                  <span class="folder__front right"></span>
+                </span>
+              </span>
+              <span class="hs-folder-label">installation</span>
+            </button>
+            <button class="hs-folder" type="button" data-hs-category="application">
+              <span class="folder hs-folder-icon" aria-hidden="true">
+                <span class="folder__back">
+                  <span class="paper paper-1"></span>
+                  <span class="paper paper-2"></span>
+                  <span class="paper paper-3"></span>
+                  <span class="folder__front"></span>
+                  <span class="folder__front right"></span>
+                </span>
+              </span>
+              <span class="hs-folder-label">application design</span>
+            </button>
+          </aside>
+
+          <div class="hs-preview-strip" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+
+          <article class="hs-detail active" data-hs-panel="artworks">
+            <h2>school artworks</h2>
+            <div class="artwork-carousel" aria-label="School artworks carousel">
+              <div class="artwork-stack" tabindex="0" aria-label="Use left and right arrow keys to browse school artworks"></div>
+            </div>
+            <div class="hs-description artwork-description" data-artwork-description aria-live="polite">
+              <p class="poster-title">Portrait</p>
+              <p>Oil pastel</p>
+              <p>2023.10</p>
+              <p>
+                This is a self-portrait. Inspired by Zinaida Serebriakova’s artwork At the Dressing Table, I utilized
+                color and composition to evoke nostalgia for my childhood in this painting. The interplay of warm and
+                cool colors creates a contrast between reality and memory.
+              </p>
+            </div>
+          </article>
+
+          <article class="hs-detail" data-hs-panel="posters">
+            <h2>graphic posters</h2>
+            <figure class="poster-feature">
+              <img src="assets/graphic-posters-monitoring-supervisor.png" alt="Monitoring Supervisor graphic poster series" />
+            </figure>
+            <div class="hs-description poster-description">
+              <p class="poster-title">Monitoring Supervisor</p>
+              <p>Adobe Creative Suite, Graffiti Art</p>
+              <p>2024.3–2024.6</p>
+              <p>
+                This series of graphic posters examines the tension between institutional control and individual freedom
+                in some Chinese colleges. Inspired by graffiti aesthetics, the visual language conveys frustration,
+                resistance, and the desire for self-expression. Through bold typography and expressive compositions,
+                the project invites viewers to reflect on how authority shapes students' daily lives and encourages
+                critical thinking about personal autonomy.
+              </p>
+            </div>
+            <object
+              class="poster-pdf"
+              data="assets/highschool-graphic-posters-process.pdf?v=38"
+              type="application/pdf"
+              aria-label="Monitoring Supervisor process PDF"
+            >
+              <a href="assets/highschool-graphic-posters-process.pdf?v=38" target="_blank" rel="noreferrer">Open process PDF</a>
+            </object>
+          </article>
+
+          <article class="hs-detail" data-hs-panel="ui">
+            <h2>UI program</h2>
+            <div class="ui-program-media">
+              <figure class="ui-program-video">
+                <video src="assets/ui-program-demo.mp4" controls autoplay muted loop playsinline preload="metadata"></video>
+                <figcaption>mini-program demonstrate</figcaption>
+              </figure>
+              <div class="hs-description ui-program-description">
+                <p class="poster-title">Nanjing Ethnic Kites Exhibition</p>
+                <p>Adobe Creative Suite, TouchDesigner, Figma, Rhino 7, KeyShot, Cardboard</p>
+                <p>2023.8 – 2023.12</p>
+                <p>
+                  Nanjing Ethnic Kites are a valuable part of China's traditional cultural heritage, yet they have become
+                  less engaging to younger generations. To encourage greater public interest, I designed a digital museum
+                  experience that combines interactive installations, digital posters, and online experiences. By
+                  integrating contemporary digital media with traditional craftsmanship, the project reimagines how
+                  cultural heritage can be presented in ways that are more accessible and engaging for younger audiences.
+                </p>
+              </div>
+            </div>
+            <object
+              class="poster-pdf"
+              data="assets/ui-program-working-process.pdf?v=40"
+              type="application/pdf"
+              aria-label="Nanjing Ethnic Kites Exhibition working process PDF"
+            >
+              <a href="assets/ui-program-working-process.pdf?v=40" target="_blank" rel="noreferrer">Open process PDF</a>
+            </object>
+          </article>
+
+          <article class="hs-detail" data-hs-panel="installation">
+            <h2>installation</h2>
+            <figure class="poster-feature installation-feature">
+              <img src="assets/installation-bound-mind.png" alt="Bound Mind interactive installation documentation" />
+            </figure>
+            <div class="hs-description poster-description">
+              <p class="poster-title">Bound Mind</p>
+              <p>Acrylic, Arduino, Pneumatic Valves, Balloon, Paper</p>
+              <p>2023.3–2023.5</p>
+              <p>
+                It is an interactive installation exploring how information overload and social conformity influence
+                independent thinking. Using Arduino-controlled pneumatic valves, a balloon covered with fragmented text
+                repeatedly inflates and deflates inside a transparent acrylic box. The breathing motion visualizes the
+                mind struggling between expansion and restriction in today's digital society.
+              </p>
+            </div>
+            <object
+              class="poster-pdf"
+              data="assets/installation-bound-mind-working-process.pdf?v=41"
+              type="application/pdf"
+              aria-label="Bound Mind working process PDF"
+            >
+              <a href="assets/installation-bound-mind-working-process.pdf?v=41" target="_blank" rel="noreferrer">Open process PDF</a>
+            </object>
+          </article>
+
+          <article class="hs-detail" data-hs-panel="application">
+            <h2>application design</h2>
+            <figure class="poster-feature application-feature">
+              <img src="assets/application-invisible-age.png" alt="Invisible Age mobile app screen overview" />
+            </figure>
+            <div class="hs-description poster-description">
+              <p class="poster-title">Invisible Age</p>
+              <p>Figma, GitHub</p>
+              <p>2024.2–2024.6</p>
+              <p>
+                Invisible Age is a mobile app designed to bridge the generational gap between young people and older
+                adults. Through interactive games, chat features, and a mentoring system, the app encourages mutual
+                learning: younger users help older adults improve their digital skills, while older users share their
+                life experiences and knowledge. The project aims to foster meaningful intergenerational connections
+                through technology.
+              </p>
+            </div>
+            <object
+              class="poster-pdf"
+              data="assets/application-invisible-age-working-process.pdf?v=42"
+              type="application/pdf"
+              aria-label="Invisible Age working process PDF"
+            >
+              <a href="assets/application-invisible-age-working-process.pdf?v=42" target="_blank" rel="noreferrer">Open process PDF</a>
+            </object>
+          </article>
+        </div>
+      </section>
+
+      <section id="college" class="projects section college-section">
+        <div class="page-tabs pill-nav-container" aria-label="Section navigation">
+          <nav class="pill-nav" aria-label="Primary">
+            <a class="pill-logo" href="#home" aria-label="Back to homepage"><img src="assets/profile-cats/nav-cat.png" alt="" /></a>
+            <div class="pill-nav-items desktop-only">
+              <ul class="pill-list" role="menubar">
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#profile"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">profile</span><span class="pill-label-hover" aria-hidden="true">profile</span></span></a></li>
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#high-school"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">highschool projects</span><span class="pill-label-hover" aria-hidden="true">highschool projects</span></span></a></li>
+                <li role="none"><a class="pill page-tab active" role="menuitem" href="#college"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">college projects</span><span class="pill-label-hover" aria-hidden="true">college projects</span></span></a></li>
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#contact"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">contact</span><span class="pill-label-hover" aria-hidden="true">contact</span></span></a></li>
+              </ul>
+            </div>
+            <button class="mobile-menu-button mobile-only" type="button" aria-label="Toggle menu" aria-expanded="false" data-pill-menu-button><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+          </nav>
+          <div class="mobile-menu-popover mobile-only" data-pill-mobile-menu>
+            <ul class="mobile-menu-list">
+              <li><a class="mobile-menu-link" href="#profile">profile</a></li>
+              <li><a class="mobile-menu-link" href="#high-school">highschool projects</a></li>
+              <li><a class="mobile-menu-link active" href="#college">college projects</a></li>
+              <li><a class="mobile-menu-link" href="#contact">contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="college-workspace" id="college-workspace" aria-live="polite"></div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="page-tabs pill-nav-container" aria-label="Section navigation">
+          <nav class="pill-nav" aria-label="Primary">
+            <a class="pill-logo" href="#home" aria-label="Back to homepage"><img src="assets/profile-cats/nav-cat.png" alt="" /></a>
+            <div class="pill-nav-items desktop-only">
+              <ul class="pill-list" role="menubar">
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#profile"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">profile</span><span class="pill-label-hover" aria-hidden="true">profile</span></span></a></li>
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#high-school"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">highschool projects</span><span class="pill-label-hover" aria-hidden="true">highschool projects</span></span></a></li>
+                <li role="none"><a class="pill page-tab" role="menuitem" href="#college"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">college projects</span><span class="pill-label-hover" aria-hidden="true">college projects</span></span></a></li>
+                <li role="none"><a class="pill page-tab active" role="menuitem" href="#contact"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">contact</span><span class="pill-label-hover" aria-hidden="true">contact</span></span></a></li>
+              </ul>
+            </div>
+            <button class="mobile-menu-button mobile-only" type="button" aria-label="Toggle menu" aria-expanded="false" data-pill-menu-button><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+          </nav>
+          <div class="mobile-menu-popover mobile-only" data-pill-mobile-menu>
+            <ul class="mobile-menu-list">
+              <li><a class="mobile-menu-link" href="#profile">profile</a></li>
+              <li><a class="mobile-menu-link" href="#high-school">highschool projects</a></li>
+              <li><a class="mobile-menu-link" href="#college">college projects</a></li>
+              <li><a class="mobile-menu-link active" href="#contact">contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <form class="contact-note-form" data-note-form>
+          <label class="sr-only" for="visitor-note">Leave something</label>
+          <input id="visitor-note" name="note" maxlength="200" autocomplete="off" placeholder="leave something ..." data-note-input />
+          <button class="contact-note-submit" type="submit" aria-label="Send note">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M27 5 4 15.5l9 3.2L16.5 27 27 5Z" />
+              <path d="m13 18.7 6.4-6.5" />
+            </svg>
+          </button>
+        </form>
+
+        <div class="contact-layout">
+          <div class="contact-main">
+            <p class="contact-intro">
+              <span
+                class="text-type contact-intro-type"
+                data-text-type="I am open to internships, research conversations, collaborative design work, and quiet little notes."
+                data-typing-speed="34"
+                data-initial-delay="220"
+              >
+                <span class="text-type__content"></span>
+              </span>
+              <span
+                class="text-type contact-intro-type contact-intro-type--second"
+                data-text-type="Thanks for visiting my website!"
+                data-typing-speed="34"
+                data-initial-delay="3900"
+              >
+                <span class="text-type__content"></span>
+              </span>
+            </p>
+            <ul class="contact-list" aria-label="Contact methods">
+              <li>
+                <span class="contact-label-art">email:</span>
+                <a class="contact-copy" href="mailto:chang.jing@wustl.edu">chang.jing@wustl.edu</a>
+              </li>
+              <li>
+                <span class="contact-label-art">ig:</span>
+                <a class="contact-copy" href="https://www.instagram.com/oo.jing_oo" target="_blank" rel="noreferrer">oo.jing_oo</a>
+              </li>
+              <li>
+                <span class="contact-label-art">wechat:</span>
+                <span class="contact-copy">jasmine68_chang</span>
+              </li>
+            </ul>
+          </div>
+          <div class="falling-note-field" data-note-wall aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="case-dialog" aria-labelledby="case-title">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close case study">Close</button>
+      <div class="case-media">
+        <img src="assets/work-placeholder.svg" alt="" data-case-image />
+      </div>
+      <div class="case-content">
+        <p class="eyebrow" data-case-category>Case Study</p>
+        <h2 id="case-title" data-case-title>Project Name</h2>
+        <dl class="case-meta">
+          <div>
+            <dt>Time</dt>
+            <dd data-case-time></dd>
+          </div>
+          <div>
+            <dt>Course</dt>
+            <dd data-case-course></dd>
+          </div>
+          <div>
+            <dt>Tools</dt>
+            <dd data-case-tools></dd>
+          </div>
+        </dl>
+        <section>
+          <h3>Project Background</h3>
+          <p data-case-background></p>
+        </section>
+        <section>
+          <h3>Final Outcome</h3>
+          <p data-case-outcome></p>
+        </section>
+        <section>
+          <h3>Personal Reflection</h3>
+          <p data-case-reflection></p>
+        </section>
+      </div>
+    </dialog>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js?v=87"></script>
+    <script src="script.js?v=88"></script>
+  </body>
+</html>
